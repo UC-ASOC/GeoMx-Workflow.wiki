@@ -1,11 +1,11 @@
 ### 1. Create an image
-`docker build --no-cache --tag lootpiz/geomx-workflow .`
+`docker build --no-cache --tag ucasoc/geomx-workflow .`
 
 ### 2. Push the image to DockerHub
-`docker push lootpiz/geomx-workflow`
+`docker push ucasoc/geomx-workflow`
 
 ### 3. Run the Docker app
-`docker run --interactive --tty --rm --volume WORKING_DIRECTORY:/home/rstudio/analysis --volume YAML_DIR/config.yaml:/home/rstudio/analysis/config.yaml lootpiz/geomx-workflow`
+`docker run --interactive --tty --rm --volume WORKING_DIRECTORY:/home/rstudio/analysis --volume YAML_DIR/config.yaml:/home/rstudio/analysis/config.yaml ucasoc/geomx-workflow`
 
 ### 4. Interactive mode with an R interface
-`docker run -it --rm lootpiz/geomx-workflow R`
+`docker run -it --rm ucasoc/geomx-workflow R`
